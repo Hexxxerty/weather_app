@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>WeatherSX</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="content">
+        <h1 id="welcomer">Привет! В каком городе ты хочешь узнать погоду?</h1>
+        <input type="text" id="cityInput" placeholder="Введите город..." />
+        <button id="sendButton">Отправить</button>
+      </div>
+      <div class="weather-container">
+        <img src="img/cloudySnow.svg" alt="Weather Icon" class="weather-pic" />
+        <h1 class="weather-temp">0°C</h1>
+        <h2 class="city-name">Ростов-на-Дону</h2>
+
+        <div class="weather-details">
+          <p class="humidity"><span>80%</span> Влажность</p>
+          <p class="wind"><span>4 м/с</span> Скорость ветра</p>
+        </div>
+      </div>
+    </div>
+    <script src="weather.js"></script>
+  </body>
+</html>
